@@ -1,0 +1,8 @@
+# 排版整理前的原文备份
+*.bak
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
